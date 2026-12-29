@@ -1,0 +1,6 @@
+{
+  "name": "PREMIUM PRO APP STORE",
+  "description": "A futuristic 3D dark storefront for selling professional apps and software with direct WhatsApp purchasing and secure admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
